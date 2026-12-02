@@ -1,0 +1,9 @@
+{
+  "name": "day-08-linux-troubleshooting-wallet",
+  "version": "1.0.0",
+  "description": "Day 8: Linux troubleshooting for a digital wallet simulator (process, disk, port, permissions, logs, and EADDRINUSE recovery)",
+  "type": "module",
+  "scripts": {
+    "start": "node src/walletServer.js"
+  }
+}
