@@ -1,0 +1,15 @@
+{
+  "name": "day-06-docker-compose-itinerary",
+  "version": "1.0.0",
+  "description": "Travel itinerary planner API + MongoDB via Docker Compose with health checks and named volume persistence",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongoose": "^8.12.1",
+    "zod": "^3.24.2"
+  }
+}

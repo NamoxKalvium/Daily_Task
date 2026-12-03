@@ -1,0 +1,49 @@
+name: IoT Energy Dashboard CI
+
+on:
+  push:
+    branches:
+      - main
+      - "day-07-*"
+    paths:
+      - ".github/workflows/iot-energy-ci.yml"
+      - "day-07-ci-pipeline-iot-energy/**"
+  pull_request:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/iot-energy-ci.yml"
+      - "day-07-ci-pipeline-iot-energy/**"
+
+jobs:
+  lint-and-test:
+    name: Install, Lint & Test (Node ${{ matrix.node-version }})
+    runs-on: ubuntu-latest
+
+    strategy:
+      matrix:
+        node-version: [22.x]
+
+    defaults:
+      run:
+        working-directory: day-07-ci-pipeline-iot-energy
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+          cache: npm
+          cache-dependency-path: day-07-ci-pipeline-iot-energy/package-lock.json
+
+      - name: Install locked dependencies
+        run: npm ci
+
+      - name: Run ESLint
+        run: npm run lint
+
+      - name: Run IoT anomaly & validation tests
+        run: npm test
