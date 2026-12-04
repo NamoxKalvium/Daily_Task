@@ -1,0 +1,11 @@
+{
+  "name": "day-09-networking-http-restaurant",
+  "version": "1.0.0",
+  "description": "Day 9: Networking & HTTP debugging for a restaurant reservation system (DNS, TCP/TLS, HTTP status codes, CORS, and failure diagnosis)",
+  "type": "module",
+  "scripts": {
+    "start": "node src/reservationServer.js",
+    "test": "node --test test/reservation.test.js",
+    "reproduce": "sh scripts/reproduce-debug.sh"
+  }
+}
