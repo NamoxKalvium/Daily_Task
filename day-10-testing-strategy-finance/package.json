@@ -1,0 +1,12 @@
+{
+  "name": "day-10-testing-strategy-finance",
+  "version": "1.0.0",
+  "description": "Day 10: Testing strategy for a personal finance tracker (expense categorization and monthly budget alerts)",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js",
+    "test:unit": "node --test test/budgetRules.unit.test.js",
+    "test:integration": "node --test test/expensesApi.integration.test.js"
+  }
+}
