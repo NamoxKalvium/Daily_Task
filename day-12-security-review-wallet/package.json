@@ -1,0 +1,10 @@
+{
+  "name": "day-12-security-review-wallet",
+  "version": "1.0.0",
+  "description": "Day 12: Security review & hardened digital wallet simulator (transaction ledger and idempotent payments)",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  }
+}
