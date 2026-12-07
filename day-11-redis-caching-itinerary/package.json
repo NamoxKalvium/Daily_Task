@@ -1,0 +1,11 @@
+{
+  "name": "day-11-redis-caching-itinerary",
+  "version": "1.0.0",
+  "description": "Day 11: Redis cache-aside implementation for a collaborative travel itinerary planner",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js",
+    "benchmark": "node scripts/benchmark.js"
+  }
+}
