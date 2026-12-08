@@ -1,0 +1,10 @@
+{
+  "name": "day-13-websockets-restaurant",
+  "version": "1.0.0",
+  "description": "Day 13: WebSockets & realtime events for a Restaurant Reservation System (party size, availability, cancellation rules)",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  }
+}
