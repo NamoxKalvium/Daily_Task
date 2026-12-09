@@ -1,0 +1,11 @@
+{
+  "name": "day-14-file-upload-finance",
+  "version": "1.0.0",
+  "description": "Day 14: Safe file upload & storage for a Personal Finance Tracker (receipts & bank statement CSVs with expense categorization and monthly budget alerts)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  }
+}
